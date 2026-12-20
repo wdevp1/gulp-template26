@@ -1,0 +1,16 @@
+{
+  "extends": [
+    "stylelint-config-standard-scss",
+    "stylelint-config-recess-order"
+  ],
+  "rules": {
+    "selector-class-pattern": null,
+    "color-named": "never",
+    "no-empty-source": [
+      true,
+      {
+        "severity": "warning"
+      }
+    ]
+  }
+}
